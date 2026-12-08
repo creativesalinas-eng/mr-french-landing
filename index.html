@@ -34,7 +34,6 @@
 </head>
 <body class="antialiased">
 
-  <!-- PEGA AQUÍ LA URL DE GOOGLE APPS SCRIPT DE TU HOJA "LEADS MR FRENCH" -->
   <script>
     const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyszKO8sFqNS-F2oxlk40etnCB5M5ybhk3TE8ZN_BXasNAS8Z9Oh8vKuYtGi-d8jAE/exec";
     const WHATSAPP_EMPRESA = "+52 55 1952 2666";
@@ -80,10 +79,10 @@
       Sin mínimo · Sin contrato · +20 años de experiencia
     </p>
 
-    <!-- FOTO CAMIONETA MR FRENCH (Reemplaza src por tu foto de camioneta) -->
-    <div class="bg-white rounded-3xl p-4 shadow-sm border border-stone-200/60">
-      <div class="rounded-2xl overflow-hidden bg-stone-100 aspect-[16/10]">
-        <img src="camiontea.png" alt="Unidad Mr. French Tintorero a domicilio" class="w-full h-full object-cover" />
+    <!-- FOTO CAMIONETA MR FRENCH (CENTRADA Y COMPLETA) -->
+    <div class="bg-white rounded-3xl p-5 shadow-sm border border-stone-200/60">
+      <div class="rounded-2xl bg-white flex items-center justify-center p-2">
+        <img src="camiontea.png" alt="Unidad Mr. French Tintorero a domicilio" class="max-h-64 w-auto mx-auto object-contain" />
       </div>
       <p class="text-center text-[11px] text-stone-500 font-medium mt-3">
         Recolección a domicilio en CDMX
@@ -91,7 +90,7 @@
     </div>
   </section>
 
-  <!-- COBERTURA + FORMULARIO DE 3 CUADROS (GUARDA EN EXCEL / GOOGLE SHEETS) -->
+  <!-- COBERTURA + FORMULARIO DE 3 CUADROS -->
   <section id="cobertura" class="max-w-xl mx-auto px-5 pb-16">
     <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-stone-200/70">
       <p class="text-[10px] font-bold tracking-[0.18em] uppercase text-stone-400 mb-2">
@@ -105,7 +104,6 @@
       </p>
 
       <form id="frenchForm" class="space-y-4">
-        <!-- Cuadro 1: Código Postal -->
         <div>
           <label for="cp" class="block text-xs font-semibold text-[#121b2d] mb-1.5">Tu código postal</label>
           <input 
@@ -120,7 +118,6 @@
           />
         </div>
 
-        <!-- Cuadro 2: Nombre -->
         <div>
           <label for="nombre" class="block text-xs font-semibold text-[#121b2d] mb-1.5">Tu nombre</label>
           <input 
@@ -133,7 +130,6 @@
           />
         </div>
 
-        <!-- Cuadro 3: Teléfono / WhatsApp -->
         <div>
           <label for="whatsapp" class="block text-xs font-semibold text-[#121b2d] mb-1.5">Tu teléfono / WhatsApp</label>
           <input 
@@ -155,7 +151,6 @@
         </button>
       </form>
 
-      <!-- Confirmación tras enviar -->
       <div id="mensajeExito" class="hidden text-center py-6 space-y-3">
         <div class="w-12 h-12 rounded-full bg-amber-50 text-[#c9a25e] flex items-center justify-center mx-auto text-xl font-bold border border-amber-200">
           ✓
@@ -177,7 +172,7 @@
     </div>
   </section>
 
-  <!-- EL PROBLEMA (SECCIÓN OSCURA INCLINADA) -->
+  <!-- EL PROBLEMA -->
   <section class="bg-[#121b2d] text-white py-16 px-5">
     <div class="max-w-xl mx-auto">
       <p class="text-[10px] font-bold tracking-[0.2em] uppercase text-[#c9a25e] mb-3">
@@ -208,7 +203,6 @@
       Cada tejido, con el tratamiento que necesita.
     </h2>
 
-    <!-- Lista de servicios -->
     <div class="divide-y divide-stone-200 border-t border-b border-stone-200 mb-10">
       <div class="py-4">
         <h3 class="font-bold text-sm text-[#121b2d]">Trajes y sacos</h3>
@@ -240,55 +234,55 @@
       </div>
     </div>
 
-    <!-- Cuadrícula de 8 fotos (Reemplaza los src con tus fotos reales) -->
+    <!-- Cuadrícula de 8 fotos (CENTRADAS) -->
     <div class="grid grid-cols-2 gap-3.5">
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=500&q=80" alt="Trajes y sacos" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=500&q=80" alt="Trajes y sacos" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Trajes y sacos</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Trajes y sacos</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=500&q=80" alt="Camisas" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=500&q=80" alt="Camisas" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Camisas</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Camisas</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=500&q=80" alt="Calzado" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=500&q=80" alt="Calzado" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Calzado</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Calzado</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1589756823695-278bc923f962?auto=format&fit=crop&w=500&q=80" alt="Corbatas" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1589756823695-278bc923f962?auto=format&fit=crop&w=500&q=80" alt="Corbatas" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Corbatas</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Corbatas</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=500&q=80" alt="Seda y delicados" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=500&q=80" alt="Seda y delicados" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Seda y delicados</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Seda y delicados</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=500&q=80" alt="Mezclilla" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=500&q=80" alt="Mezclilla" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Mezclilla</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Mezclilla</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80" alt="Piel y gamuza" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=500&q=80" alt="Piel y gamuza" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Piel y gamuza</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Piel y gamuza</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl overflow-hidden bg-stone-200 mb-1.5">
-          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=500&q=80" alt="Restauración" class="w-full h-full object-cover" />
+        <div class="aspect-square rounded-2xl overflow-hidden bg-white border border-stone-200/60 flex items-center justify-center p-2 mb-1.5">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=500&q=80" alt="Restauración" class="max-w-full max-h-full mx-auto object-contain rounded-xl" />
         </div>
-        <p class="text-[11px] font-semibold text-[#121b2d]">Restauración</p>
+        <p class="text-[11px] font-semibold text-[#121b2d] text-center">Restauración</p>
       </div>
     </div>
   </section>
@@ -302,8 +296,9 @@
       De tu puerta a tu puerta.
     </h2>
 
-    <div class="rounded-3xl overflow-hidden bg-white border border-stone-200/70 mb-6 aspect-[4/3]">
-      <img src="celular.png" alt="Seguimiento digital Mr. French" class="w-full h-full object-cover" />
+    <!-- FOTO CELULAR (CENTRADA Y COMPLETA) -->
+    <div class="rounded-3xl bg-white border border-stone-200/70 mb-6 p-5 flex items-center justify-center">
+      <img src="celular.png" alt="Seguimiento digital Mr. French" class="max-h-72 w-auto mx-auto object-contain" />
     </div>
 
     <div class="space-y-3.5">
@@ -347,9 +342,10 @@
       </p>
     </div>
 
-    <div class="bg-white rounded-3xl p-4 border border-stone-200/70 shadow-xs">
-      <div class="rounded-2xl overflow-hidden bg-stone-100 aspect-[4/3] mb-4">
-        <img src="camisa.png" alt="Camisa empacada con control de calidad" class="w-full h-full object-cover" />
+    <!-- FOTO CAMISA (CENTRADA Y COMPLETA) -->
+    <div class="bg-white rounded-3xl p-5 border border-stone-200/70 shadow-xs">
+      <div class="rounded-2xl bg-white flex items-center justify-center p-2 mb-4">
+        <img src="camisa.png" alt="Camisa empacada con control de calidad" class="max-h-72 w-auto mx-auto object-contain" />
       </div>
       <div class="space-y-1.5 text-xs font-medium text-[#121b2d] px-1">
         <p><span class="text-[#c9a25e] mr-1.5">✓</span> Cada prenda se revisa</p>
@@ -358,7 +354,7 @@
     </div>
   </section>
 
-  <!-- HECHO PARA TU RITMO -->
+  <!-- HECHO PARA TU RITMO (FOTOS CENTRADAS Y SIN RECORTE) -->
   <section class="max-w-xl mx-auto px-5 pb-16">
     <p class="text-[10px] font-bold tracking-[0.2em] uppercase text-stone-400 mb-2">
       DIFERENCIADORES
@@ -368,24 +364,30 @@
     </h2>
 
     <div class="space-y-5">
-      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/70">
-        <img src="calendario.png" alt="El mismo tiempo" class="w-full h-44 object-cover" />
+      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/70 pt-5">
+        <div class="px-5 flex items-center justify-center">
+          <img src="calendario.png" alt="El mismo tiempo" class="max-h-56 w-auto mx-auto object-contain" />
+        </div>
         <div class="p-5">
           <h3 class="font-bold text-base text-[#121b2d]">El mismo tiempo</h3>
           <p class="text-xs text-stone-500 mt-1">Recogemos y entregamos dos veces por semana en tu ruta asignada.</p>
         </div>
       </div>
 
-      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/70">
-        <img src="camisas.png" alt="El trato correcto" class="w-full h-44 object-cover" />
+      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/70 pt-5">
+        <div class="px-5 flex items-center justify-center">
+          <img src="camisas.png" alt="El trato correcto" class="max-h-56 w-auto mx-auto object-contain" />
+        </div>
         <div class="p-5">
           <h3 class="font-bold text-base text-[#121b2d]">El trato correcto</h3>
           <p class="text-xs text-stone-500 mt-1">Conocemos cada fibra y aplicamos el cuidado exacto que merece.</p>
         </div>
       </div>
 
-      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/70">
-        <img src="manos.png" alt="El estándar que esperas" class="w-full h-44 object-cover" />
+      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/70 pt-5">
+        <div class="px-5 flex items-center justify-center">
+          <img src="manos.png" alt="El estándar que esperas" class="max-h-56 w-auto mx-auto object-contain" />
+        </div>
         <div class="p-5">
           <h3 class="font-bold text-base text-[#121b2d]">El estándar que esperas</h3>
           <p class="text-xs text-stone-500 mt-1">Personal uniformado, vehículos rotulados y seguimiento puntual.</p>
@@ -448,7 +450,6 @@
         </div>
       </div>
 
-      <!-- Logo Mr. French + bandera francesa -->
       <div class="mb-8">
         <p class="font-serif-editorial italic font-bold text-4xl text-white leading-none">Mr. French</p>
         <p class="text-[10px] tracking-[0.35em] uppercase text-stone-300 mt-1.5">TINTORERO</p>
@@ -482,7 +483,6 @@
       btnSubmit.disabled = true;
       btnSubmit.textContent = "Verificando disponibilidad...";
 
-      // Registrar conversión (Lead) en el Píxel de Meta
       if (typeof fbq === 'function') {
         fbq('track', 'Lead', {
           content_name: 'Formulario Cobertura Mr French',
@@ -490,7 +490,6 @@
         });
       }
 
-      // Guardar en Google Sheets / Excel
       fetch(GOOGLE_SCRIPT_URL, {
         method: 'POST',
         mode: 'no-cors',
